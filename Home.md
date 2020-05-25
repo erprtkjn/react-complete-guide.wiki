@@ -1,0 +1,1 @@
+cmd> create-react-app --scripts-version 1.1.5
